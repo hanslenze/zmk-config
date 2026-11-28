@@ -2,8 +2,8 @@
  * Copyright (c) 2020 The ZMK Contributors
  * SPDX-License-Identifier: MIT
  *
- * This is a QWERTY keymap for the Kapoard keyboard.
- * Last edited by Hans Lenze Kaper, 2025-01-02.
+ * This is a QWERTY keymap for the Kapoardv2 keyboard.
+ * Last edited by Hans Lenze Kaper, 2026-11-28.
  */
 
 #define ZMK_POINTING_DEFAULT_MOVE_VAL 1100  // default: 600
