@@ -18,16 +18,21 @@
 #
 ---
 include:
-  - board: nice_nano_v2
-    shield: humla
-    artifact-name: humla-nice_nano_v2
+#  - board: nice_nano_v2
+#    shield: humla
+#    artifact-name: humla-nice_nano_v2
 #  - board: nice_nano_v2
 #    shield: kapoard
 #    artifact-name: kapoard-nice_nano_v2
 #    snippet: studio-rpc-usb-uart
 #    cmake-args: -DCONFIG_ZMK_STUDIO=y
+#  - board: sparkfun_pro_micro_rp2040
+#    shield: kapoard
+#    artifact-name: kapoard-rp2040
+#    snippet: studio-rpc-usb-uart
+#    cmake-args: -DCONFIG_ZMK_STUDIO=y
   - board: sparkfun_pro_micro_rp2040
-    shield: kapoard
-    artifact-name: kapoard-nice_nano_v2
+    shield: kapoardv2
+    artifact-name: kapoardv2-rp2040
     snippet: studio-rpc-usb-uart
     cmake-args: -DCONFIG_ZMK_STUDIO=y
