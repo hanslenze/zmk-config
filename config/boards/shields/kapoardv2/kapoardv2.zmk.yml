@@ -1,6 +1,6 @@
 file_format: "1"
-id: kapoard
-name: Kapoard
+id: kapoardv2
+name: Kapoardv2
 type: shield
 url: na
 requires: [pro_micro]

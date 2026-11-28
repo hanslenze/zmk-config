@@ -5,7 +5,8 @@
  */
 
 #include <dt-bindings/zmk/matrix_transform.h>
-#include "kapoard-layout.dtsi"
+#include "kapoardv2-layout.dtsi"
+
 
 / {
     kscan0: kscan_0 {        

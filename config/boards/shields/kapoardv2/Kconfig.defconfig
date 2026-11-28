@@ -2,9 +2,9 @@
 # Copyright (c) 2020 The ZMK Contributors
 # SPDX-License-Identifier: MIT
 
-if SHIELD_KAPOARD
+if SHIELD_KAPOARDV2
 
 config ZMK_KEYBOARD_NAME
-    default "kapoard"
+    default "kapoardv2"
 
 endif
